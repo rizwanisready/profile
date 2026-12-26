@@ -15,7 +15,6 @@
       --bg-page: #f1f5f9;
       --bg-card: #ffffff;
       --border: #cbd5e1;
-      --chip-bg: #eef2f6;
     }
 
     * {
@@ -147,7 +146,7 @@
       align-items: baseline;
       flex-wrap: wrap;
       gap: 6px;
-      margin-bottom: 5px;
+      margin-bottom: 3px;
     }
 
     .role-title {
@@ -160,6 +159,13 @@
       font-size: 12.5px;
       font-style: italic;
       color: var(--text-muted);
+    }
+
+    .role-context {
+      font-size: 12.8px;
+      font-style: italic;
+      color: var(--secondary);
+      margin-bottom: 6px;
     }
 
     ul {
@@ -290,8 +296,8 @@
 
     <section>
       <h2>Technical Skills</h2>
-      <div class="skill-row"><strong>Backend &amp; Architecture:</strong> Python, FastAPI, Django, Django REST Framework (DRF), Flask, Node.js, Spring Boot, Microservices, Async Clean Architecture (Repository, Service, Unit of Work), RESTful APIs, WebSockets/Socket.IO, RBAC, IAM, PII Data Security, AES Encryption (At Rest &amp; In Transit), Database Modeling &amp; Data Dictionaries, Polyglot Persistence</div>
-      <div class="skill-row"><strong>Data Pipelines, Observability &amp; Resilience:</strong> Event-Driven Architecture, AWS Kafka, Unified Trigger &amp; Ingestion APIs, Deduplication Policies, Custom Parallel ETL Schedulers (ThreadPoolExecutors), Idempotency Keys, Dynamic Rechurn/Retry Queues, Transactional Outbox Pattern, Circuit Breakers &amp; Alerting, Stored Procedures, Structured JSON Logging, Distributed Tracing (correlation_id), Change Data Capture (CDC) &amp; Incremental Sync</div>
+      <div class="skill-row"><strong>Backend &amp; Architecture:</strong> Python, FastAPI, Django, Django REST Framework (DRF), Flask, Node.js, Spring Boot, Microservices, Async Clean Architecture, RESTful APIs, WebSockets/Socket.IO, RBAC, IAM, Database Modeling &amp; Data Dictionaries, Polyglot Persistence</div>
+      <div class="skill-row"><strong>Data Pipelines &amp; Distributed Resilience:</strong> Event-Driven Architecture, AWS Kafka, Unified Trigger &amp; Ingestion APIs, Deduplication Policies, Custom Parallel ETL Schedulers (ThreadPoolExecutors), Idempotency Keys, Dynamic Rechurn/Retry Queues, Transactional Outbox Pattern, Circuit Breakers &amp; Alerting, Stored Procedures, Structured JSON Logging, Distributed Tracing (correlation_id), Change Data Capture (CDC) &amp; Incremental Sync</div>
       <div class="skill-row"><strong>AI, Conversational Voice &amp; Computer Vision:</strong> Sarvam AI, Azure Voice Live API, Voice Activity Detection (VAD), Full-Duplex Voice Streams, RAG (Retrieval-Augmented Generation), LangChain, LangGraph, LLMs (GPT-4), Prompt Engineering, OpenAI Fine-Tuning, Automated LLM Evals, Deepgram, Amazon Polly, Text-to-Speech, OCR, Face Recognition, YOLO Object Detection &amp; Segmentation</div>
       <div class="skill-row"><strong>Databases, Cloud &amp; DevOps:</strong> PostgreSQL, MySQL, MongoDB, Azure Databricks, Azure CosmosDB, AWS (EC2, RDS, S3, Kafka), Azure (Container Apps, Repos, Images, Postgres), Celery, APScheduler, Docker, Git, GitHub Actions, CI/CD</div>
       <div class="skill-row"><strong>Third-Party Integrations:</strong> Exotel Dialer, Stripe, RazorPay, Google SSO, eKYC, OneSignal, Riya Travels API, Google Places, Upstox, Brevo</div>
@@ -303,38 +309,41 @@
 
       <div class="role">
         <div class="role-header">
-          <div class="role-title">Senior Backend &amp; AI Engineer (Python &amp; AI Engineering) — DataEaze Systems | Client: Mahindra Finance</div>
+          <div class="role-title">Senior Backend &amp; AI Engineer (Python &amp; AI) &nbsp;|&nbsp; DataEaze Systems | Client: Mahindra Finance</div>
           <div class="role-meta">Nov 2025 – Present | Mumbai, India</div>
         </div>
+        <div class="role-context">Built LLM and Agentic AI calling systems to sell and cross-sell Mahindra Finance loans.</div>
         <ul>
           <li><strong>Unified Ingestion &amp; Trigger APIs:</strong> Architected initial event trigger APIs and normalized multi-source third-party data ingestion into a single interface with strict deduplication rules, eliminating downstream lead collisions across business verticals.</li>
           <li><strong>State-Driven Voice AI Orchestration:</strong> Engineered production conversational voice bots using Sarvam AI, Azure Voice Live API, and Exotel Dialer; managed VAD/dynamic state transitions, real-time variable capture, and robust fallback policies.</li>
           <li><strong>Parallel ETL Schedulers &amp; Databricks:</strong> Built custom ETL job schedulers using ThreadPoolExecutors to concurrently bulk-process post-call analytics, extracting, classifying (connected vs. non-connected), and loading outcomes into Azure Databricks.</li>
           <li><strong>Idempotent Rechurn &amp; Lifecycle Engine:</strong> Designed a dynamic retry and rechurn engine governed by idempotency keys, intraday frequency limits, fallback thresholds, and lifecycle-end caps to prevent infinite recursion and customer over-calling.</li>
           <li><strong>Distributed Consistency &amp; Circuit Breakers:</strong> Implemented the Transactional Outbox pattern paired with automated circuit breakers, monitoring, and alert notifications to protect downstream vertical APIs during high-concurrency traffic spikes.</li>
-          <li><strong>PII Encryption &amp; Data Security:</strong> Implemented application-level AES encryption for sensitive PII (Personally Identifiable Information) prior to database persistence and outbound HTTP transmission, protecting customer data at rest and in transit.</li>
+          <li><strong>PII Encryption &amp; Data Security:</strong> Implemented application-level AES encryption for sensitive PII (Personally Identifiable Information) before database storage and HTTP transmission, protecting customer data both at rest and in transit.</li>
         </ul>
       </div>
 
       <div class="role">
         <div class="role-header">
-          <div class="role-title">Backend Developer (Python) – AI Solutions &amp; Microservices — Website Developers India</div>
+          <div class="role-title">Backend Developer (Python) – AI Solutions &amp; Microservices &nbsp;|&nbsp; Website Developers India</div>
           <div class="role-meta">Nov 2022 – Oct 2025 | Mumbai, India</div>
         </div>
+        <div class="role-context">Translated diverse client requirements in a service-based mobile app development.</div>
         <ul>
           <li><strong>Microservices &amp; Throughput Optimization:</strong> Led end-to-end backend architecture and AI/ML integrations across FastAPI, Django, and Node.js; deployed scalable microservices on AWS (EC2, RDS, S3) and VPS, boosting API throughput by 40%+ via Celery async pipelines.</li>
           <li><strong>Engineering Leadership &amp; Standards:</strong> Mentored and led a team of 4 backend developers, enforcing Async Clean Architecture (Repository/Service/UoW), code review rigor, and automated CI/CD workflows with GitHub Actions and Docker.</li>
-          <li><strong>Low-Level Design (LLD) &amp; Database Architecture:</strong> Designed normalized ER diagrams and relational schemas from scratch; applied LLD patterns—including the Singleton pattern for reusable database connection pooling—and implemented a centralized trigger endpoint to ingest and route incoming events to downstream services.</li>
+          <li><strong>Low-Level Design (LLD) &amp; Database Architecture:</strong> Designed normalized ER diagrams and relational schemas from scratch; applied LLD patterns—including the Singleton pattern for reusable database connection pooling and the Factory pattern for dynamic object initialization—and implemented a centralized trigger endpoint to ingest and route incoming events to downstream services.</li>
           <li><strong>Server-Side Rendering &amp; Query Optimization:</strong> Reduced database read load by fetching only required columns with limit/offset pagination and strategically caching frequent responses for server-side rendered views.</li>
-          <li><strong>Zero-Downtime Releases &amp; A/B Traffic Routing:</strong> Managed safe staging-to-production branch promotions using dual Azure Container Apps versions running side-by-side; shifted percentage-based traffic (canary/A/B routing) to newer releases while monitoring stability and performance metrics.</li>
+          <li><strong>Zero-Downtime Releases &amp; A/B Traffic Routing:</strong> Managed safe staging-to-production branch promotions using dual container apps running side-by-side versions; shifted percentage-based traffic (canary/A/B routing) to newer releases while monitoring stability and performance metrics.</li>
         </ul>
       </div>
 
       <div class="role">
         <div class="role-header">
-          <div class="role-title">Python Developer — Fahad International Services</div>
+          <div class="role-title">Python Developer &nbsp;|&nbsp; Fahad International Services</div>
           <div class="role-meta">Jun 2022 – Nov 2022 | Mumbai, India</div>
         </div>
+        <div class="role-context">Delivered product-based new features and platform enhancements.</div>
         <ul>
           <li><strong>High-Concurrency REST APIs &amp; Security:</strong> Built and maintained RESTful APIs using Django REST Framework (DRF) with Role-Based Access Control (RBAC), custom permission classes, and third-party payment, authentication, and notification integrations.</li>
           <li><strong>Relational Database Optimization:</strong> Designed atomic, transactional PostgreSQL and MySQL schemas incorporating strategic indexing and query optimization to support high-performance internal and client-facing applications.</li>
@@ -349,31 +358,31 @@
       <div class="project-group">
         <h3>Enterprise BFSI Automation &amp; Voice AI (DataEaze Systems – Mahindra Finance)</h3>
         <ul>
-          <li><strong>Credit Bureau Trigger Pipeline</strong> <span class="tech-tag">[FastAPI, Exotel, Rechurn Engine]</span>: Built real-time CIBIL inquiry ingestion forwarding into a spot AI calling bot with automated variable capture, deduplicated lead routing, and multi-stage rechurn controls.</li>
-          <li><strong>Instant Loan Qualification (PL Next / Suvidha)</strong> <span class="tech-tag">[FastAPI, Voice AI, Downstreaming]</span>: Developed automated trigger APIs and conversational AI screening for high-volume pre-approved cohorts, capturing real-time call dispositions and routing qualified leads to target business verticals.</li>
-          <li><strong>Vehicle Refinance Campaign Engine</strong> <span class="tech-tag">[Eligibility ETL, Vertical Routing]</span>: Automated multi-source customer data ingestion and eligibility filtering to execute targeted AI outreach and deliver qualified vehicle refinance leads to designated verticals.</li>
-          <li><strong>WhatsApp Drop-Off Journey (PL)</strong> <span class="tech-tag">[AWS Kafka, Lifecycle Engine]</span>: Streamed real-time webpage drop-off events via AWS Kafka to trigger timely AI calls, enforcing lifecycle-end caps on rechurn counts and driving personal loan conversions over WhatsApp.</li>
-          <li><strong>Voice Bot QA &amp; Prompt Refinement Evals</strong> <span class="tech-tag">[OpenAI, Sarvam AI, Prompt Evals]</span>: Built a daily OpenAI LLM evaluation pipeline that audits production call transcripts against the Business BRD, benchmarking bot accuracy and driving systematic prompt refinement across voice campaigns.</li>
-          <li><strong>Transcript-Level Lead Validation Evals</strong> <span class="tech-tag">[OpenAI, LLM Evals, Data Quality]</span>: Engineered an automated post-call transcript validation step to detect and filter out false-positive leads before they enter downstream routing, ensuring only qualified leads reach business verticals.</li>
+          <li><strong>Credit Bureau Trigger Pipeline</strong> <span class="tech-tag">[FastAPI, Exotel, Rechurn Engine]</span> — Built real-time CIBIL inquiry ingestion forwarding into a spot AI calling bot with automated variable capture, deduplicated lead routing, and multi-stage rechurn controls.</li>
+          <li><strong>Instant Loan Qualification (PL Next / Suvidha)</strong> <span class="tech-tag">[FastAPI, Voice AI, Downstreaming]</span> — Developed automated trigger APIs and conversational AI screening for high-volume pre-approved cohorts, capturing real-time call dispositions and routing qualified leads to target business verticals.</li>
+          <li><strong>Vehicle Refinance Campaign Engine</strong> <span class="tech-tag">[Eligibility ETL, Vertical Routing]</span> — Automated multi-source customer data ingestion and eligibility filtering to execute targeted AI outreach and deliver qualified vehicle refinance leads to designated verticals.</li>
+          <li><strong>WhatsApp Drop-Off Journey (PL)</strong> <span class="tech-tag">[AWS Kafka, Lifecycle Engine]</span> — Streamed real-time webpage drop-off events via AWS Kafka to trigger timely AI calls while enforcing lifecycle-end caps on rechurn counts and driving personal loan conversions through WhatsApp.</li>
+          <li><strong>Voice Bot QA &amp; Prompt Refinement Evals</strong> <span class="tech-tag">[OpenAI, Sarvam AI, Prompt Evals]</span> — Built a daily OpenAI LLM evaluation pipeline that audits production call transcripts against the Business BRD, benchmarking bot accuracy and driving systematic prompt refinement across voice campaigns.</li>
+          <li><strong>Transcript-Level Lead Validation Evals</strong> <span class="tech-tag">[OpenAI, LLM Evals, Data Quality]</span> — Engineered an automated post-call transcript validation step to detect and filter out false-positive leads before they enter downstream routing, ensuring only qualified leads reach business verticals.</li>
         </ul>
       </div>
 
       <div class="project-group">
         <h3>Microservices, Voice AI &amp; Computer Vision (Website Developers India)</h3>
         <ul>
-          <li><strong>AI Voice Bot</strong> <span class="tech-tag">[FastAPI, WebSockets, Azure VAD, Exotel]</span>: Deployed real-time conversational telephony on Azure Container Apps with Azure Voice Live API, VAD-driven low-latency barge-in, RAG-powered tool calling, structured LLM variable extraction, and automated post-call SMS workflows.</li>
-          <li><strong>ZingHR – Travel Portal (Lead Developer)</strong> <span class="tech-tag">[FastAPI, PostgreSQL, Riya Travels API]</span>: Architected an async microservice (Clean Architecture: Repository, Service, Unit of Work) integrating Riya Travels APIs for live flight/hotel bookings, daily HR portal synchronization, and complex stored procedures.</li>
-          <li><strong>Bio-Imaging Research Project (Canada – Live, Lead Developer)</strong> <span class="tech-tag">[FastAPI, YOLO, PostgreSQL, AWS S3]</span>: Built YOLO segmentation and classification pipelines for real-time detection of infected lymph nodes in animal X-rays (Fujifilm camera); deployed FastAPI inference endpoints with PostgreSQL metadata and AWS S3 storage.</li>
-          <li><strong>GoodTimes App (UK – Live on Play Store &amp; App Store)</strong> <span class="tech-tag">[Django, WebSockets, Stripe, Google SSO]</span>: Engineered mobile APIs and an IAM-secured admin dashboard featuring multi-tier Stripe subscriptions, coupons, referral wallets, Google SSO, OneSignal push notifications, and real-time WebSocket chat.</li>
-          <li><strong>Nifty 11 – Fantasy Sports App</strong> <span class="tech-tag">[Django, DRF, Stripe, eKYC, IAM]</span>: Designed high-throughput REST APIs for a fantasy gaming platform supporting real-time leaderboards, automated eKYC onboarding, Stripe payments, and an IAM-secured admin dashboard.</li>
+          <li><strong>AI Voice Bot</strong> <span class="tech-tag">[FastAPI, WebSockets, Azure VAD, Exotel]</span> — Deployed real-time conversational telephony on Azure Container Apps with Azure Voice Live API, VAD-driven low-latency barge-in, RAG-powered tool calling, structured LLM variable extraction, and automated post-call SMS workflows.</li>
+          <li><strong>ZingHR – Travel Portal (Lead Developer)</strong> <span class="tech-tag">[FastAPI, PostgreSQL, Riya Travels API]</span> — Architected an async microservice (Clean Architecture: Repository, Service, Unit of Work) integrating Riya Travels APIs for live flight/hotel bookings, daily HR portal synchronization, and complex stored procedures.</li>
+          <li><strong>Bio-Imaging Research Project (Canada – Live, Lead Developer)</strong> <span class="tech-tag">[FastAPI, YOLO, PostgreSQL, AWS S3]</span> — Built YOLO segmentation and classification pipelines for real-time detection of infected lymph nodes in animal X-rays (Fujifilm camera); deployed FastAPI inference endpoints with PostgreSQL metadata and AWS S3 storage.</li>
+          <li><strong>GoodTimes App (UK – Live on Play Store &amp; App Store)</strong> <span class="tech-tag">[Django, WebSockets, Stripe, Google SSO]</span> — Engineered mobile APIs and an IAM-secured admin dashboard featuring multi-tier Stripe subscriptions, coupons, referral wallets, Google SSO, OneSignal push notifications, and real-time WebSocket chat.</li>
+          <li><strong>Nifty 11 – Fantasy Sports App</strong> <span class="tech-tag">[Django, DRF, Stripe, eKYC, IAM]</span> — Designed high-throughput REST APIs for a fantasy gaming platform supporting real-time leaderboards, automated eKYC onboarding, Stripe payments, and an IAM-secured admin dashboard.</li>
         </ul>
       </div>
 
       <div class="project-group">
         <h3>Inventory, Expense &amp; Lifecycle Platforms (Fahad International Services &amp; Other)</h3>
         <ul>
-          <li><strong>FIS – Inventory &amp; Expense Management (Optify)</strong> <span class="tech-tag">[Node.js, EJS, Django, RBAC]</span>: Built multi-role dashboards (Admin, Vendor, Customer) following Async Clean Architecture (Controller–Service–Repository) with granular RBAC and audit trails for raw materials, expenses, invoices, and reports.</li>
-          <li><strong>XDA / xdawards (UAE)</strong> <span class="tech-tag">[Django, Stripe]</span>: Built a public awards portal and dedicated Admin, Judge, and Contestant dashboards integrating Stripe entry payments and automated multi-judge scoring aggregation.</li>
+          <li><strong>FIS – Inventory &amp; Expense Management (Optify)</strong> <span class="tech-tag">[Node.js, EJS, Django, RBAC]</span> — Built multi-role dashboards (Admin, Vendor, Customer) following Async Clean Architecture (Controller–Service–Repository) with granular RBAC and audit trails for raw materials, expenses, invoices, and reports.</li>
+          <li><strong>XDA / xdawards (UAE)</strong> <span class="tech-tag">[Django, Stripe]</span> — Built a public awards portal and dedicated Admin, Judge, and Contestant dashboards integrating Stripe entry payments and automated multi-judge scoring aggregation.</li>
         </ul>
       </div>
     </section>
