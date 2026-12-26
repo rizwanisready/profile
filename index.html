@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rizwan Abdul Aziz Shaikh — Senior Backend & AI Engineer</title>
+  <meta name="description" content="Senior Backend & AI Engineer specializing in Distributed Systems, Data Pipelines, and Voice AI Architecture." />
+  <style>
+    :root {
+      --primary: #1b365d;
+      --secondary: #2c5282;
+      --text-dark: #0f172a;
+      --text-body: #1e293b;
+      --text-muted: #475569;
+      --bg-page: #f1f5f9;
+      --bg-card: #ffffff;
+      --border: #cbd5e1;
+      --chip-bg: #eef2f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-body);
+      line-height: 1.5;
+      padding: 28px 16px;
+    }
+
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-print:hover {
+      background: var(--secondary);
+    }
+
+    .resume {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--bg-card);
+      padding: 44px 52px;
+      border-radius: 8px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.08);
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--secondary);
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 12px;
+    }
+
+    .contact a {
+      color: var(--secondary);
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 20px;
+    }
+
+    h2 {
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+    }
+
+    .summary {
+      font-size: 13.5px;
+      color: var(--text-body);
+      text-align: left;
+    }
+
+    /* Skills */
+    .skill-row {
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .skill-row strong {
+      color: var(--text-dark);
+    }
+
+    /* Experience */
+    .role {
+      margin-bottom: 16px;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+
+    .role-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-dark);
+    }
+
+    .role-meta {
+      font-size: 12.5px;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    ul {
+      padding-left: 18px;
+    }
+
+    li {
+      font-size: 13px;
+      margin-bottom: 4.5px;
+      color: var(--text-body);
+    }
+
+    li strong {
+      color: var(--text-dark);
+    }
+
+    /* Projects */
+    .project-group {
+      margin-bottom: 14px;
+    }
+
+    .project-group h3 {
+      font-size: 13.2px;
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 6px;
+    }
+
+    .tech-tag {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* Education */
+    .edu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 13.2px;
+      margin-bottom: 4px;
+    }
+
+    .edu-item strong {
+      color: var(--text-dark);
+    }
+
+    .edu-year {
+      font-size: 12.5px;
+      font-style: italic;
+      color: var(--text-muted);
+    }
+
+    .languages {
+      font-size: 13.2px;
+      margin-top: 8px;
+    }
+
+    /* Responsive */
+    @media (max-width: 640px) {
+      .resume {
+        padding: 24px 20px;
+      }
+      header h1 {
+        font-size: 22px;
+      }
+      .role-header, .edu-item {
+        flex-direction: column;
+        gap: 1px;
+      }
+    }
+
+    /* Print / PDF */
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none;
+      }
+      .resume {
+        box-shadow: none;
+        padding: 0.4in 0.5in;
+        max-width: 100%;
+        border-radius: 0;
+      }
+      a {
+        color: var(--text-body) !important;
+        text-decoration: none !important;
+      }
+      section, .role, .project-group {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="btn-print" onclick="window.print()">Download / Print PDF</button>
+  </div>
+
+  <main class="resume">
+    <header>
+      <h1>RIZWAN ABDUL AZIZ SHAIKH</h1>
+      <div class="subtitle">Senior Backend &amp; AI Engineer &nbsp;|&nbsp; Distributed Systems, Data Pipelines &amp; Voice AI Architecture</div>
+      <div class="contact">
+        <span>Mumbai, India</span>
+        <span>&bull;</span>
+        <a href="tel:+919324092503">+91 9324092503</a>
+        <span>&bull;</span>
+        <a href="mailto:rizwanisready@gmail.com">rizwanisready@gmail.com</a>
+        <span>&bull;</span>
+        <a href="https://linkedin.com/in/rizwanisready" target="_blank" rel="noopener">linkedin.com/in/rizwanisready</a>
+        <span>&bull;</span>
+        <a href="https://github.com/rizwanisready" target="_blank" rel="noopener">github.com/rizwanisready</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="summary">
+        Senior Backend &amp; AI Engineer with 4+ years of production experience architecting scalable microservices, high-throughput event-driven data pipelines, and real-time conversational AI systems using Python (FastAPI, Django, DRF, Flask), Node.js, AWS, and Azure. Deep expertise in backend architecture and distributed reliability—including Async Clean Architecture (Repository, Service, Unit of Work), Transactional Outbox messaging, idempotent retry/rechurn engines, circuit breakers, and deduplicated ingestion APIs. Proven track record of leading engineering teams, boosting API throughput by 40%+, and delivering mission-critical BFSI, enterprise SaaS, and live computer vision platforms.
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skill-row"><strong>Backend &amp; Architecture:</strong> Python, FastAPI, Django, Django REST Framework (DRF), Flask, Node.js, Spring Boot, Microservices, Async Clean Architecture (Repository, Service, Unit of Work), RESTful APIs, WebSockets/Socket.IO, RBAC, IAM, PII Data Security, AES Encryption (At Rest &amp; In Transit), Database Modeling &amp; Data Dictionaries, Polyglot Persistence</div>
+      <div class="skill-row"><strong>Data Pipelines, Observability &amp; Resilience:</strong> Event-Driven Architecture, AWS Kafka, Unified Trigger &amp; Ingestion APIs, Deduplication Policies, Custom Parallel ETL Schedulers (ThreadPoolExecutors), Idempotency Keys, Dynamic Rechurn/Retry Queues, Transactional Outbox Pattern, Circuit Breakers &amp; Alerting, Stored Procedures, Structured JSON Logging, Distributed Tracing (correlation_id), Change Data Capture (CDC) &amp; Incremental Sync</div>
+      <div class="skill-row"><strong>AI, Conversational Voice &amp; Computer Vision:</strong> Sarvam AI, Azure Voice Live API, Voice Activity Detection (VAD), Full-Duplex Voice Streams, RAG (Retrieval-Augmented Generation), LangChain, LangGraph, LLMs (GPT-4), Prompt Engineering, OpenAI Fine-Tuning, Automated LLM Evals, Deepgram, Amazon Polly, Text-to-Speech, OCR, Face Recognition, YOLO Object Detection &amp; Segmentation</div>
+      <div class="skill-row"><strong>Databases, Cloud &amp; DevOps:</strong> PostgreSQL, MySQL, MongoDB, Azure Databricks, Azure CosmosDB, AWS (EC2, RDS, S3, Kafka), Azure (Container Apps, Repos, Images, Postgres), Celery, APScheduler, Docker, Git, GitHub Actions, CI/CD</div>
+      <div class="skill-row"><strong>Third-Party Integrations:</strong> Exotel Dialer, Stripe, RazorPay, Google SSO, eKYC, OneSignal, Riya Travels API, Google Places, Upstox, Brevo</div>
+      <div class="skill-row"><strong>Delivery &amp; Project Scoping:</strong> Agile / Scrum, Sprint Planning, API Effort Estimation, Figma/Spec-to-Architecture Translation</div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="role">
+        <div class="role-header">
+          <div class="role-title">Senior Backend &amp; AI Engineer (Python &amp; AI Engineering) — DataEaze Systems | Client: Mahindra Finance</div>
+          <div class="role-meta">Nov 2025 – Present | Mumbai, India</div>
+        </div>
+        <ul>
+          <li><strong>Unified Ingestion &amp; Trigger APIs:</strong> Architected initial event trigger APIs and normalized multi-source third-party data ingestion into a single interface with strict deduplication rules, eliminating downstream lead collisions across business verticals.</li>
+          <li><strong>State-Driven Voice AI Orchestration:</strong> Engineered production conversational voice bots using Sarvam AI, Azure Voice Live API, and Exotel Dialer; managed VAD/dynamic state transitions, real-time variable capture, and robust fallback policies.</li>
+          <li><strong>Parallel ETL Schedulers &amp; Databricks:</strong> Built custom ETL job schedulers using ThreadPoolExecutors to concurrently bulk-process post-call analytics, extracting, classifying (connected vs. non-connected), and loading outcomes into Azure Databricks.</li>
+          <li><strong>Idempotent Rechurn &amp; Lifecycle Engine:</strong> Designed a dynamic retry and rechurn engine governed by idempotency keys, intraday frequency limits, fallback thresholds, and lifecycle-end caps to prevent infinite recursion and customer over-calling.</li>
+          <li><strong>Distributed Consistency &amp; Circuit Breakers:</strong> Implemented the Transactional Outbox pattern paired with automated circuit breakers, monitoring, and alert notifications to protect downstream vertical APIs during high-concurrency traffic spikes.</li>
+          <li><strong>PII Encryption &amp; Data Security:</strong> Implemented application-level AES encryption for sensitive PII (Personally Identifiable Information) prior to database persistence and outbound HTTP transmission, protecting customer data at rest and in transit.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <div class="role-title">Backend Developer (Python) – AI Solutions &amp; Microservices — Website Developers India</div>
+          <div class="role-meta">Nov 2022 – Oct 2025 | Mumbai, India</div>
+        </div>
+        <ul>
+          <li><strong>Microservices &amp; Throughput Optimization:</strong> Led end-to-end backend architecture and AI/ML integrations across FastAPI, Django, and Node.js; deployed scalable microservices on AWS (EC2, RDS, S3) and VPS, boosting API throughput by 40%+ via Celery async pipelines.</li>
+          <li><strong>Engineering Leadership &amp; Standards:</strong> Mentored and led a team of 4 backend developers, enforcing Async Clean Architecture (Repository/Service/UoW), code review rigor, and automated CI/CD workflows with GitHub Actions and Docker.</li>
+          <li><strong>Low-Level Design (LLD) &amp; Database Architecture:</strong> Designed normalized ER diagrams and relational schemas from scratch; applied LLD patterns—including the Singleton pattern for reusable database connection pooling—and implemented a centralized trigger endpoint to ingest and route incoming events to downstream services.</li>
+          <li><strong>Server-Side Rendering &amp; Query Optimization:</strong> Reduced database read load by fetching only required columns with limit/offset pagination and strategically caching frequent responses for server-side rendered views.</li>
+          <li><strong>Zero-Downtime Releases &amp; A/B Traffic Routing:</strong> Managed safe staging-to-production branch promotions using dual Azure Container Apps versions running side-by-side; shifted percentage-based traffic (canary/A/B routing) to newer releases while monitoring stability and performance metrics.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <div class="role-title">Python Developer — Fahad International Services</div>
+          <div class="role-meta">Jun 2022 – Nov 2022 | Mumbai, India</div>
+        </div>
+        <ul>
+          <li><strong>High-Concurrency REST APIs &amp; Security:</strong> Built and maintained RESTful APIs using Django REST Framework (DRF) with Role-Based Access Control (RBAC), custom permission classes, and third-party payment, authentication, and notification integrations.</li>
+          <li><strong>Relational Database Optimization:</strong> Designed atomic, transactional PostgreSQL and MySQL schemas incorporating strategic indexing and query optimization to support high-performance internal and client-facing applications.</li>
+          <li><strong>Admin Push Notification Dashboard:</strong> Built a dedicated admin panel integrated with OneSignal to dispatch targeted single and bulk mobile push notifications across multiple user segments.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Engineering Projects</h2>
+
+      <div class="project-group">
+        <h3>Enterprise BFSI Automation &amp; Voice AI (DataEaze Systems – Mahindra Finance)</h3>
+        <ul>
+          <li><strong>Credit Bureau Trigger Pipeline</strong> <span class="tech-tag">[FastAPI, Exotel, Rechurn Engine]</span>: Built real-time CIBIL inquiry ingestion forwarding into a spot AI calling bot with automated variable capture, deduplicated lead routing, and multi-stage rechurn controls.</li>
+          <li><strong>Instant Loan Qualification (PL Next / Suvidha)</strong> <span class="tech-tag">[FastAPI, Voice AI, Downstreaming]</span>: Developed automated trigger APIs and conversational AI screening for high-volume pre-approved cohorts, capturing real-time call dispositions and routing qualified leads to target business verticals.</li>
+          <li><strong>Vehicle Refinance Campaign Engine</strong> <span class="tech-tag">[Eligibility ETL, Vertical Routing]</span>: Automated multi-source customer data ingestion and eligibility filtering to execute targeted AI outreach and deliver qualified vehicle refinance leads to designated verticals.</li>
+          <li><strong>WhatsApp Drop-Off Journey (PL)</strong> <span class="tech-tag">[AWS Kafka, Lifecycle Engine]</span>: Streamed real-time webpage drop-off events via AWS Kafka to trigger timely AI calls, enforcing lifecycle-end caps on rechurn counts and driving personal loan conversions over WhatsApp.</li>
+          <li><strong>Voice Bot QA &amp; Prompt Refinement Evals</strong> <span class="tech-tag">[OpenAI, Sarvam AI, Prompt Evals]</span>: Built a daily OpenAI LLM evaluation pipeline that audits production call transcripts against the Business BRD, benchmarking bot accuracy and driving systematic prompt refinement across voice campaigns.</li>
+          <li><strong>Transcript-Level Lead Validation Evals</strong> <span class="tech-tag">[OpenAI, LLM Evals, Data Quality]</span>: Engineered an automated post-call transcript validation step to detect and filter out false-positive leads before they enter downstream routing, ensuring only qualified leads reach business verticals.</li>
+        </ul>
+      </div>
+
+      <div class="project-group">
+        <h3>Microservices, Voice AI &amp; Computer Vision (Website Developers India)</h3>
+        <ul>
+          <li><strong>AI Voice Bot</strong> <span class="tech-tag">[FastAPI, WebSockets, Azure VAD, Exotel]</span>: Deployed real-time conversational telephony on Azure Container Apps with Azure Voice Live API, VAD-driven low-latency barge-in, RAG-powered tool calling, structured LLM variable extraction, and automated post-call SMS workflows.</li>
+          <li><strong>ZingHR – Travel Portal (Lead Developer)</strong> <span class="tech-tag">[FastAPI, PostgreSQL, Riya Travels API]</span>: Architected an async microservice (Clean Architecture: Repository, Service, Unit of Work) integrating Riya Travels APIs for live flight/hotel bookings, daily HR portal synchronization, and complex stored procedures.</li>
+          <li><strong>Bio-Imaging Research Project (Canada – Live, Lead Developer)</strong> <span class="tech-tag">[FastAPI, YOLO, PostgreSQL, AWS S3]</span>: Built YOLO segmentation and classification pipelines for real-time detection of infected lymph nodes in animal X-rays (Fujifilm camera); deployed FastAPI inference endpoints with PostgreSQL metadata and AWS S3 storage.</li>
+          <li><strong>GoodTimes App (UK – Live on Play Store &amp; App Store)</strong> <span class="tech-tag">[Django, WebSockets, Stripe, Google SSO]</span>: Engineered mobile APIs and an IAM-secured admin dashboard featuring multi-tier Stripe subscriptions, coupons, referral wallets, Google SSO, OneSignal push notifications, and real-time WebSocket chat.</li>
+          <li><strong>Nifty 11 – Fantasy Sports App</strong> <span class="tech-tag">[Django, DRF, Stripe, eKYC, IAM]</span>: Designed high-throughput REST APIs for a fantasy gaming platform supporting real-time leaderboards, automated eKYC onboarding, Stripe payments, and an IAM-secured admin dashboard.</li>
+        </ul>
+      </div>
+
+      <div class="project-group">
+        <h3>Inventory, Expense &amp; Lifecycle Platforms (Fahad International Services &amp; Other)</h3>
+        <ul>
+          <li><strong>FIS – Inventory &amp; Expense Management (Optify)</strong> <span class="tech-tag">[Node.js, EJS, Django, RBAC]</span>: Built multi-role dashboards (Admin, Vendor, Customer) following Async Clean Architecture (Controller–Service–Repository) with granular RBAC and audit trails for raw materials, expenses, invoices, and reports.</li>
+          <li><strong>XDA / xdawards (UAE)</strong> <span class="tech-tag">[Django, Stripe]</span>: Built a public awards portal and dedicated Admin, Judge, and Contestant dashboards integrating Stripe entry payments and automated multi-judge scoring aggregation.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Languages</h2>
+      <div class="edu-item">
+        <span><strong>Master of Computer Applications (MCA)</strong> — Mumbai University</span>
+        <span class="edu-year">Pursuing</span>
+      </div>
+      <div class="edu-item">
+        <span><strong>Bachelor of Commerce (B.Com)</strong> — Mumbai University</span>
+        <span class="edu-year">2014</span>
+      </div>
+      <div class="edu-item">
+        <span><strong>Bachelor of Business Administration (BBA / BMS)</strong> — Tilak Maharashtra University, Pune</span>
+        <span class="edu-year">2013</span>
+      </div>
+      <div class="languages"><strong>Languages:</strong> English, Hindi, Marathi (Full Proficiency)</div>
+    </section>
+  </main>
+</body>
+</html>
